@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <title>Hero Gym 🦾</title>
+  </head>
+
+  <body>
+    <!-- العنوان -->
+    <h1 class="title">🦾 Gym Hero 🦾</h1>
+
+    <!-- الهيدر -->
+    <header>
+      <button id="addMemberBtn">➕ إضافة عضو</button>
+      <button id="searchMemberBtn">🔍 بحث عن الأعضاء</button>
+    </header>
+
+    <!-- مودال إضافة عضو -->
+    <div id="addModal" class="modal">
+      <div class="modal-content">
+        <span id="closeAddModal">&times;</span>
+        <h2>إضافة عضو جديد</h2>
+
+        <label for="Productname">اسم العضو:</label>
+        <input type="text" id="Productname" />
+
+        <label for="ProductPrice">مدة الاشتراك:</label>
+        <input type="text" list="subscription" id="ProductPrice" />
+        <datalist id="subscription">
+          <option value="شهر" />
+          <option value="شهرين" />
+          <option value="3 شهور" />
+          <option value="6 شهور" />
+        </datalist>
+
+        <label for="Productcategory">نوع الاشتراك:</label>
+        <input type="text" list="category" id="Productcategory" />
+        <datalist id="category">
+          <option value="حديد" />
+          <option value="فيتنس" />
+          <option value="يوغا" />
+          <option value="بيلاتس" />
+          <option value="كروس فت" />
+        </datalist>
+
+        <label for="Productdesc">ملاحظات:</label>
+        <textarea id="Productdesc"></textarea>
+
+        <label for="Productimage">صورة العضو:</label>
+        <input type="file" accept="image/*" id="Productimage" />
+
+        <button id="btn">أضف الاشتراك</button>
+      </div>
+    </div>
+
+    <!-- البحث -->
+    <div id="searchSection">
+      <input type="text" id="searchInput" placeholder="ابحث عن عضو..." />
+      <div id="rowDate"></div>
+    </div>
+
+    <!-- مودال تحديث -->
+    <div id="updateModal" class="modal">
+      <div class="modal-content">
+        <span id="closeModal">&times;</span>
+        <h2>تحديث بيانات العضو</h2>
+
+        <label for="updName">اسم العضو:</label>
+        <input type="text" id="updName" />
+
+        <label for="updPrice">مدة الاشتراك:</label>
+        <input type="text" id="updPrice" />
+
+        <label for="updCategory">نوع الاشتراك:</label>
+        <input type="text" id="updCategory" />
+
+        <label for="updDesc">ملاحظات:</label>
+        <textarea id="updDesc"></textarea>
+
+        <button id="saveBtn">حفظ</button>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script001.js"></script>
+  </body>
+</html>

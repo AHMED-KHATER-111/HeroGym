@@ -1,0 +1,332 @@
+/* ================== خلفية الصفحة ================== */
+body {
+  background-image: url(man-1282232_1920.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed; /* الصورة تبقى ثابتة */
+  background-position: center; /* يضمن تمركز الصورة */
+}
+
+/* ======================ال Button====================== */
+header {
+  display: flex;
+  justify-content: center; /* يخلي العناصر في النص */
+  gap: 20px; /* مسافة بين الزرين */
+  margin: 20px 0; /* مسافة فوق وتحت */
+}
+header {
+  display: flex;
+  justify-content: center; /* محاذاة أفقية */
+  align-items: center; /* محاذاة عمودية */
+  height: 20vh; /* يخلي الهيدر ياخد طول الشاشة كله */
+  gap: 20px;
+}
+#addMemberBtn,
+#searchMemberBtn {
+  width: 30rem;
+  height: 45px;
+  margin: 10px auto;
+  border-radius: 25px;
+  background-color: #8b0000;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  display: block;
+  border: 2px solid #8b0000;
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+#addMemberBtn:hover {
+  background-color: #b22222;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  border-color: #b22222;
+}
+#searchMemberBtn:hover {
+  background-color: #b22222;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  border-color: #b22222;
+}
+
+/* ================== العنوان ================== */
+.title {
+  text-align: center;
+  font-size: 3rem;
+  color: #fefefe;
+  margin-bottom: 20px;
+  font-family: "Arial", sans-serif;
+}
+
+/* ================== جدول الإدخال ================== */
+.table {
+  display: flex;
+  flex-direction: column;
+  width: 75%;
+  margin: auto;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.table input {
+  font-size: 20px;
+  border-radius: 10px;
+  height: 25px;
+}
+
+.table input:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 1.5rem rgba(229, 5, 5, 0.35);
+  transition: all 0.5s;
+}
+
+.table label {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 1000;
+}
+
+/* ================== الحاوية الرئيسية ================== */
+.container {
+  width: 99%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ================== عرض الكروت ================== */
+#rowDate {
+  padding: 10px;
+  width: 97%;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  justify-items: center;
+}
+
+.card {
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  padding: 15px;
+  width: 100%;
+  max-width: 250px;
+  background: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 1.5rem rgba(252, 4, 4, 0.985);
+}
+
+.card img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card-body {
+  text-align: center;
+}
+
+/* ================== الأزرار ================== */
+.btn1,
+#btn {
+  width: 90%;
+  height: 45px;
+  margin: 10px auto;
+  border-radius: 25px;
+  background-color: #8b0000;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  display: block;
+  border: 2px solid #8b0000;
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+#btn:hover,
+.btn1:hover {
+  background-color: #b22222;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  border-color: #b22222;
+}
+
+/* ================== زر البحث ================== */
+#searchBtn {
+  all: unset;
+  width: 50px;
+  height: 25px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 20px;
+  margin-left: 20px;
+  color: #fff;
+  background-color: #b22222;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.2);
+}
+
+#searchBtn:hover {
+  transform: scale(1.05);
+  transition: all 0.5s;
+  box-shadow: 0 40px 40px rgb(227, 10, 10);
+  color: #ffffff;
+  border-color: #b22222;
+  background-color: #8b0000;
+}
+
+#searchInput {
+  display: flex;
+  justify-content: center; /* محاذاة أفقية */
+  align-items: center;
+  width: 200px;
+  height: 45px;
+  margin: auto;
+  margin-bottom: 20px;
+  text-align: center;
+  border-radius: 25px;
+  background-color: #8b0000;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  border: 2px solid #8b0000;
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+#searchInput:hover {
+  background-color: #b22222;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  border-color: #b22222;
+}
+
+/* ================== Media Queries ================== */
+/* موبايل */
+@media (max-width: 768px) {
+  #rowDate {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .btn1,
+  #someId {
+    font-size: 18px;
+  }
+}
+
+/* تابلت */
+@media (min-width: 680px) and (max-width: 900px) {
+  #rowDate {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) and (max-width: 1133px) {
+  #rowDate {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1133px) and (max-width: 1700px) {
+  #rowDate {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ================== المودال (الإضافة والتحديث) ================== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+  margin: 8% auto;
+  padding: 35px;
+  border-radius: 15px;
+  width: 70%;
+  max-width: 650px;
+  box-shadow: 0 0 1.5rem rgba(229, 5, 5, 0.873);
+  font-family: "Arial", sans-serif;
+}
+
+.modal-content h2 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.modal-content label {
+  display: block;
+  margin-top: 10px;
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  padding: 8px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 2px solid #b22222;
+}
+
+.modal-content button {
+  width: 100%;
+  height: 45px;
+  border-radius: 25px;
+  background-color: #8b0000;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 10px;
+  border: 2px solid #8b0000;
+}
+
+.modal-content button:hover {
+  background-color: #b22222;
+  transform: scale(1.05);
+  transition: all 0.3s;
+}
+
+/* زر الإغلاق (X) */
+#closeAddModal,
+#closeModal {
+  float: right;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#closeAddModal {
+  color: rgb(255, 255, 255);
+}
+#closeAddModal:hover {
+  color: #c62c2c;
+}
+
+#closeModal {
+  color: #fefefe;
+}
+
+#closeModal:hover {
+  color: #c62c2c;
+}
